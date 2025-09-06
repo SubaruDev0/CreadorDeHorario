@@ -2,7 +2,7 @@ from openpyxl import Workbook
 from openpyxl.styles import PatternFill, Alignment, Font
 from openpyxl.utils import get_column_letter
 
-# Horas únicas y ordenadas, tal como las pediste
+
 horas = [
     "08:00",
     "09:20",
